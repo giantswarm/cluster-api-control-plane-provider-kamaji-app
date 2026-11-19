@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Update architect to v10.18.0 (giantswarm/cluster-api-control-plane-provider-kamaji-app#134)
 - Update architect to v10.19.0 (giantswarm/cluster-api-control-plane-provider-kamaji-app#139)
-- Move the `kyverno.io/v2` PolicyException from the `policy-exceptions` namespace to `giantswarm`.
+- Move the `kyverno.io/v2` PolicyException from the `policy-exceptions` namespace to `kube-system`.
 
 ## [0.5.0] - 2026-11-09
 
